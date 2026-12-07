@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Build outputs
+/.next/
+/out/
+/.open-next/
+/.wrangler/
+
+# Local environment & secrets
+.env*.local
+.dev.vars
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript / OS
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store

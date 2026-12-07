@@ -4,6 +4,9 @@ const nextConfig = {
   poweredByHeader: false,
   compress: true,
   trailingSlash: false,
+  images: {
+    unoptimized: true,
+  },
   async headers() {
     return [
       {
