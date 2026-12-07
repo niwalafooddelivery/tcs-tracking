@@ -4,14 +4,12 @@ import React, { useState, useEffect, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import {
-  Search,
   History,
   Trash2,
   Clock,
   HelpCircle,
   Truck,
   ArrowRight,
-  Shield,
   FileText,
 } from "lucide-react";
 import TrackingForm from "@/components/TrackingForm";
@@ -87,32 +85,8 @@ export default function TrackClient() {
   };
 
   return (
-    <div className="py-12 lg:py-16 bg-brand-bg min-h-[calc(100vh-200px)]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-        {/* Breadcrumb Navigation */}
-        <nav aria-label="Breadcrumb" className="flex items-center space-x-2 text-xs text-slate-500">
-          <Link href="/" className="hover:text-brand-red transition-colors">
-            Home
-          </Link>
-          <span>/</span>
-          <span className="text-slate-800 font-semibold">Track Shipment</span>
-        </nav>
-
-        {/* Page Header */}
-        <div className="text-center max-w-3xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-100 text-brand-red text-xs font-bold uppercase tracking-wider mb-4">
-            <Search className="w-3.5 h-3.5" />
-            <span>Shipment Tracking Portal</span>
-          </div>
-          <h1 className="text-3xl sm:text-5xl font-extrabold text-brand-navy tracking-tight">
-            Track TCS Courier Shipment
-          </h1>
-          <p className="mt-3 text-base text-slate-600">
-            Submit your consignment reference to query parcel movement, distribution hub scans, and recorded delivery milestones.
-          </p>
-        </div>
-
-        {/* Tracking Search Box */}
+    <>
+      {/* Tracking Search Box */}
         <div className="max-w-3xl mx-auto">
           <TrackingForm
             initialCn={currentCn}
@@ -241,7 +215,6 @@ export default function TrackClient() {
             </p>
           </Link>
         </div>
-      </div>
-    </div>
+    </>
   );
 }
