@@ -58,7 +58,17 @@ class MultiProviderOrchestrator implements ITrackingProvider {
       };
     }
 
-    let lastFailure: TrackingResponse | null = null;
+    let bestFailure: TrackingResponse | null = null;
+    const failureRank = (res: TrackingResponse): number => {
+      const code = res.error?.code || "";
+      const provider = res.meta?.provider || "";
+      // Prefer explicit SHIPMENT_NOT_FOUND from primary trackers over queued pending sync or TrackEase 400 fallback
+      if (code === "SHIPMENT_NOT_FOUND" && !provider.includes("TrackEase")) return 4;
+      if (code === "RATE_LIMIT_EXCEEDED" || code === "AUTH_FAILED") return 3;
+      if (code === "TRACKING_PENDING_SYNC") return 2;
+      if (provider.includes("TrackEase") && res.error?.details?.includes("400")) return 0;
+      return 1;
+    };
 
     for (const provider of candidates) {
       const result = await provider.track(cnNumber);
@@ -66,7 +76,9 @@ class MultiProviderOrchestrator implements ITrackingProvider {
         return result;
       }
 
-      lastFailure = result;
+      if (!bestFailure || failureRank(result) > failureRank(bestFailure)) {
+        bestFailure = result;
+      }
       const errCode = result.error?.code || "";
 
       // Log failure and continue rotating to the next configured provider
@@ -76,7 +88,7 @@ class MultiProviderOrchestrator implements ITrackingProvider {
     }
 
     return (
-      lastFailure || {
+      bestFailure || {
         success: false,
         error: {
           code: "SHIPMENT_NOT_FOUND",

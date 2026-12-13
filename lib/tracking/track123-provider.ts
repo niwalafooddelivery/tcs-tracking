@@ -49,6 +49,7 @@ export class Track123Provider implements ITrackingProvider {
     const headers = {
       "Content-Type": "application/json",
       Accept: "application/json",
+      "User-Agent": "TCSTrackingPortal/1.0 (https://tcstracking.org)",
       "Track123-Api-Secret": apiSecret.trim(),
     };
 
@@ -67,7 +68,13 @@ export class Track123Provider implements ITrackingProvider {
 
     try {
       // 1. Query first (instant & saves import quota if already registered in Track123)
-      let queryRes = await runQuery();
+      // Retry once on transient network/connect timeouts before failing over.
+      let queryRes;
+      try {
+        queryRes = await runQuery();
+      } catch {
+        queryRes = await runQuery();
+      }
 
       if (queryRes.status === 401 || queryRes.status === 403 || queryRes.json?.code === "B0001") {
         return buildTrackingError(this.name, "AUTH_FAILED", "Track123 API secret is invalid or unauthorized.", queryRes.status);

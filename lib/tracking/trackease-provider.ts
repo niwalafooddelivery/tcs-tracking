@@ -73,6 +73,7 @@ export class TrackEaseProvider implements ITrackingProvider {
           headers: {
             "Content-Type": "application/json",
             "Accept": "application/json",
+            "User-Agent": "TCSTrackingPortal/1.0 (https://tcstracking.org)",
             "x-rapidapi-host": HOST,
             "x-rapidapi-key": key,
           },

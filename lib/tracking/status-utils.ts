@@ -98,9 +98,15 @@ export async function fetchJsonWithTimeout(
 ): Promise<{ status: number; ok: boolean; json: any; text: string }> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
+  const headers = new Headers(init.headers);
+  // Cloudflare Workers fetch() omits User-Agent by default, which triggers WAF 403 blocks on upstream APIs like Track123.
+  if (!headers.has("User-Agent")) {
+    headers.set("User-Agent", "TCSTrackingPortal/1.0 (https://tcstracking.org)");
+  }
   try {
     const response = await fetch(url, {
       ...init,
+      headers,
       signal: controller.signal,
       cache: "no-store",
     });
