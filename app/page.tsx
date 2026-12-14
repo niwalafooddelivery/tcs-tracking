@@ -10,9 +10,9 @@ import FAQ from "@/components/FAQ";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "TCS Tracking Online Pakistan – Track TCS Parcel & CN Number",
+  title: "TCS Tracking Online Pakistan – Track TCS Parcel, Courier & CN Number",
   description:
-    "Track TCS parcel and courier shipments online in Pakistan with your CN number. View delivery status and checkpoint milestones on an independent portal.",
+    "Track TCS courier and parcel shipments online across Pakistan with your 10 to 13-digit CN number. Check Cash on Delivery (COD), Daraz, Overnight Express, and international delivery status updates.",
   path: "/",
   useAbsoluteTitle: true,
 });

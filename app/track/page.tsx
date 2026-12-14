@@ -15,12 +15,12 @@ export async function generateMetadata({
   const hasQueryCn = Boolean(resolved?.cn && resolved.cn.trim().length > 0);
 
   return buildPageMetadata({
-    title: "TCS CN Tracking – Track TCS Parcel",
+    title: "TCS CN Tracking Online – Track TCS Parcel & Delivery Status",
     description:
-      "Enter your 8 to 15-digit TCS consignment number (CN) to track courier parcels, transit hub scans, and delivery updates online in Pakistan.",
+      "Enter your 10 to 13-digit TCS consignment number (CN) to track courier parcels, COD orders, Daraz shipments, transit hub scans, and delivery updates across Pakistan.",
     path: "/track",
     image: "/images/courier-delivery.jpg",
-    imageAlt: "Track TCS parcel online with consignment note lookup",
+    imageAlt: "Track TCS parcel online with consignment note lookup in Pakistan",
     robots: hasQueryCn
       ? { index: false, follow: true }
       : { index: true, follow: true },
@@ -50,13 +50,13 @@ export default function TrackPage() {
         <div className="text-center max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-100 text-brand-red text-xs font-bold uppercase tracking-wider mb-4">
             <Search className="w-3.5 h-3.5" />
-            <span>Shipment Tracking Portal</span>
+            <span>TCS CN Tracking Portal</span>
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-brand-navy tracking-tight">
-            Track TCS Courier Shipment
+            TCS Tracking by CN Number
           </h1>
           <p className="mt-3 text-base text-slate-600">
-            Submit your consignment reference to query parcel movement, distribution hub scans, and recorded delivery milestones.
+            Enter your 10 to 13-digit Consignment Number (or up to 5 CN numbers separated by commas) to check Overnight Express, Cash on Delivery (COD), Daraz, and international shipment updates across Karachi, Lahore, Islamabad, and all Pakistan hubs.
           </p>
         </div>
 

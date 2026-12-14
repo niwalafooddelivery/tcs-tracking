@@ -67,20 +67,20 @@ const PORTAL_GLANCE = [
 const PHOTO_CARDS = [
   {
     src: "/images/courier-delivery.jpg",
-    alt: "Courier delivering parcel at doorstep",
-    title: "Doorstep Delivery Tracking",
+    alt: "TCS courier rider delivering tracked COD parcel with proof of delivery at doorstep",
+    title: "Doorstep & COD Delivery Tracking",
     href: "/tracking-guide#status-meanings",
   },
   {
     src: "/images/red-delivery-van.jpg",
-    alt: "Red and white logistics delivery van",
-    title: "Nationwide Transit Network",
+    alt: "TCS Express delivery van operating parcel transit across Karachi, Lahore, and Islamabad",
+    title: "Pakistan Nationwide Transit Network",
     href: "/track",
   },
   {
     src: "/images/parcel-packing.jpg",
-    alt: "Parcel packing and airway bill preparation",
-    title: "Consignment Number Guide",
+    alt: "Air waybill label and TCS consignment note CN number guide for shippers",
+    title: "CN Number & Daraz Order Guide",
     href: "/tracking-guide#what-is-cn",
   },
 ];

@@ -13,12 +13,12 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "About Our Independent Tracking Portal",
+  title: "About tcstracking.org – Independent TCS Courier Tracking Portal",
   description:
-    "Learn how tcstracking.org operates as an independent parcel tracking portal in Pakistan for fast, privacy-focused TCS CN tracking lookups.",
+    "Learn how tcstracking.org operates as a fast, privacy-first, independent TCS parcel tracking portal in Pakistan for CN lookups, COD orders, Overnight Express, and international shipments.",
   path: "/about",
   image: "/images/parcel-sorting.jpg",
-  imageAlt: "About TCS Tracking Portal independent parcel tracking portal",
+  imageAlt: "About TCS Tracking Portal independent parcel tracking portal in Pakistan",
 });
 
 export default function AboutPage() {
@@ -101,10 +101,10 @@ export default function AboutPage() {
           </h2>
           <div className="prose text-slate-700 text-sm sm:text-base leading-relaxed space-y-3">
             <p>
-              Millions of parcels, business contracts, legal papers, and e-commerce items travel through the courier network daily. Yet, finding reliable, uncluttered tracking information on mobile phones can frequently be hampered by slow loading portals, intrusive advertising popups, and confusing interfaces.
+              Millions of parcels, legal documents, Overnight Express envelopes, Red Box shipments, and Cash on Delivery (COD) e-commerce orders move across Pakistan every week between hubs like Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, and Quetta. Yet checking consignment updates on mobile phones is often slowed down by heavy ads and confusing pages.
             </p>
             <p>
-              We created <strong>tcstracking.org</strong> as an independent parcel tracking portal—separate from TCS Express or TCS (Pvt) Limited—to offer consumers a clean, accessible place where they can run TCS CN tracking lookups and read their parcel&apos;s journey in a clear timeline.
+              We built <strong>tcstracking.org</strong> as an independent TCS parcel tracking portal—not affiliated with, endorsed by, or operated by TCS Express or TCS (Pvt) Limited—to give shoppers, COD sellers, and recipients a fast, uncluttered interface for TCS CN tracking lookups, status decoding, and checkpoint timelines.
             </p>
           </div>
         </div>

@@ -18,9 +18,9 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "TCS Tracking Guide & CN Formats",
+  title: "TCS Tracking Guide – CN Number Format, Status Meanings & Daraz COD",
   description:
-    "Learn how to find your TCS consignment number (CN), perform TCS CN tracking online in Pakistan, read status terms, and handle delivery delays.",
+    "Step-by-step guide to TCS tracking online in Pakistan: find your 10 to 13-digit CN number, separate Daraz Order ID from TCS tracking ID, decode Closed on Arrival or In Transit statuses, and fix delays.",
   path: "/tracking-guide",
   image: "/images/parcel-packing.jpg",
   imageAlt: "TCS courier tracking guide and parcel consignment number overview",
@@ -57,7 +57,7 @@ export default function TrackingGuidePage() {
             </h1>
             <div className="h-1 w-14 rounded-full bg-[#F21E26]" />
             <p className="text-base text-slate-600 leading-relaxed">
-              A step-by-step walkthrough on finding your Consignment Note (CN) number, interpreting tracking statuses, and monitoring shipment progress across domestic and international logistics corridors.
+              A complete walkthrough on finding your 10 to 13-digit Consignment Note (CN) number, distinguishing a Daraz Order ID from a TCS tracking ID, understanding status terms like <em>In Transit</em> and <em>Closed on Arrival</em>, and resolving courier delays across domestic and international routes.
             </p>
           </div>
           <div className="relative lg:col-span-5 h-52 sm:h-60 rounded-xl overflow-hidden shadow-md border border-slate-200">
@@ -258,10 +258,10 @@ export default function TrackingGuidePage() {
             <div className="p-4 rounded-xl border border-slate-200 bg-slate-50/50">
               <div className="flex items-center gap-2 mb-1">
                 <span className="w-2 h-2 rounded-full bg-red-500" />
-                <h3 className="font-bold text-slate-900 text-sm">Arrived at Destination Hub</h3>
+                <h3 className="font-bold text-slate-900 text-sm">Arrived at Destination Hub / Closed on Arrival</h3>
               </div>
               <p className="text-xs text-slate-600">
-                The transport container has arrived at the destination city facility and the consignment barcode was scanned off the manifest vehicle.
+                The shipment arrived at the destination city facility (such as Karachi, Lahore, Islamabad, Faisalabad, or Multan) and was scanned off the linehaul vehicle. <em>Closed on Arrival</em> means the branch closed for the day or holds the parcel for next-day delivery dispatch or customer self-collection.
               </p>
             </div>
 
@@ -271,27 +271,27 @@ export default function TrackingGuidePage() {
                 <h3 className="font-bold text-slate-900 text-sm">Out for Delivery</h3>
               </div>
               <p className="text-xs text-slate-600">
-                The parcel has been handed over to the localized courier route rider and is on its delivery run to the consignee’s physical address today.
+                The parcel has been handed over to the local courier rider and is on its delivery run to the consignee&apos;s address today. Keep COD payment ready if it is a Cash on Delivery order.
               </p>
             </div>
 
             <div className="p-4 rounded-xl border border-slate-200 bg-slate-50/50">
               <div className="flex items-center gap-2 mb-1">
                 <span className="w-2 h-2 rounded-full bg-emerald-600" />
-                <h3 className="font-bold text-slate-900 text-sm">Delivered</h3>
+                <h3 className="font-bold text-slate-900 text-sm">Delivered (Proof of Delivery / POD)</h3>
               </div>
               <p className="text-xs text-slate-600">
-                The delivery is fulfilled. The consignee or an authorized household representative received the parcel and provided a signature on the delivery sheet or handheld scanner.
+                The delivery is completed. The consignee or an authorized recipient signed for the parcel on the delivery manifest or rider scanner, and the receiver name is logged as Proof of Delivery (POD).
               </p>
             </div>
 
             <div className="p-4 rounded-xl border border-slate-200 bg-slate-50/50">
               <div className="flex items-center gap-2 mb-1">
                 <span className="w-2 h-2 rounded-full bg-rose-500" />
-                <h3 className="font-bold text-slate-900 text-sm">Delivery Attempt Failed / Rescheduled</h3>
+                <h3 className="font-bold text-slate-900 text-sm">Delivery Attempt Failed / Returned to Shipper (RTS)</h3>
               </div>
               <p className="text-xs text-slate-600">
-                The delivery rider visited the premises but could not complete handover (e.g. premises locked, consignee contact unavailable, COD cash not ready, or incomplete address details). A subsequent delivery attempt will typically be scheduled on the next business day.
+                The courier rider could not complete handover (premises locked, recipient unreachable, COD cash not ready, or incomplete address). After repeated failed attempts or refusal, the status may change to <em>Shipment on Hold</em> or <em>Returned to Shipper (RTS)</em>.
               </p>
             </div>
           </div>

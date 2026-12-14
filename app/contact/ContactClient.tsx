@@ -202,9 +202,17 @@ export default function ContactClient() {
           <div className="space-y-4 text-xs text-slate-600">
             <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
               <span className="font-bold text-slate-800 block">Pakistan UAN Customer Helpline</span>
-              <p className="text-slate-600 font-mono text-sm">111-123-456</p>
+              <p className="text-slate-600 font-mono text-sm">111-123-456 (+92 21 111-123-456)</p>
               <span className="text-[11px] text-slate-400 block">
-                (Standard carrier local call charges apply)
+                For delayed parcels, COD complaints, and Express Centre pickup (standard call charges apply)
+              </span>
+            </div>
+
+            <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+              <span className="font-bold text-slate-800 block">Official Customer Care Email</span>
+              <p className="text-slate-600 font-mono text-sm">customercare@tcs.com.pk</p>
+              <span className="text-[11px] text-slate-400 block">
+                Include your 10–13 digit CN number when filing a parcel inquiry
               </span>
             </div>
 

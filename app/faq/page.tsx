@@ -7,12 +7,12 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "TCS Tracking FAQ & Answers",
+  title: "TCS Tracking FAQ – CN Format, Daraz Orders, Statuses & Helpline",
   description:
-    "Answers on TCS tracking online in Pakistan, consignment number formats, courier transit times, delivery checkpoints, and resolving parcel delays.",
+    "Frequently asked questions on TCS tracking online in Pakistan: 10–13 digit CN format, tracking by mobile number, Daraz COD orders, Closed on Arrival meaning, transit times, and UAN 111-123-456.",
   path: "/faq",
   image: "/images/courier-delivery.jpg",
-  imageAlt: "TCS courier tracking frequently asked questions",
+  imageAlt: "TCS courier tracking frequently asked questions and delivery answers",
 });
 
 export default function FAQPage() {
@@ -41,7 +41,7 @@ export default function FAQPage() {
           </h1>
           <div className="mx-auto h-1 w-12 rounded-full bg-[#F21E26]" />
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            Clear answers on TCS tracking online in Pakistan, consignment note (CN) formats, courier status checkpoints, and resolving parcel delays on our independent portal.
+            Clear answers on TCS tracking online in Pakistan, 10–13 digit CN number formats, Daraz COD order lookups, tracking by mobile number, statuses like Closed on Arrival, and TCS UAN helpline support.
           </p>
         </div>
 

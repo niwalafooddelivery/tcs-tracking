@@ -7,12 +7,12 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Contact & Courier Support Directory",
+  title: "Contact & TCS Helpline Directory – UAN 111-123-456 & Support",
   description:
-    "Contact tcstracking.org for portal feedback or tracking tool issues, and find official TCS Express helpline numbers for physical delivery support.",
+    "Contact tcstracking.org for portal feedback and view the official TCS Express Pakistan helpline (UAN 111-123-456), UAE helpline (+971 600 565651), and customer care email.",
   path: "/contact",
   image: "/images/support-1.jpg",
-  imageAlt: "Customer support portal feedback and TCS Express directory",
+  imageAlt: "TCS helpline UAN 111-123-456 and independent portal contact directory",
 });
 
 export default function ContactPage() {

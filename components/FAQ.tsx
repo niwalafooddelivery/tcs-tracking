@@ -12,52 +12,72 @@ export const FAQ_DATA: FAQItem[] = [
   {
     question: "How can I track my TCS parcel online?",
     answer:
-      "To track your TCS parcel online, enter your 8 to 15-digit Consignment Note (CN) number into the tracking input box at the top of this page and click 'Track Shipment'. Our system queries the courier network and displays your shipment's current status, origin and destination cities, and a chronological history of recorded checkpoint scans.",
+      "To track your TCS parcel online, enter your 10 to 13-digit Consignment Note (CN) number into the search bar at the top of this page (without spaces, hyphens, or the 'CN' prefix) and click 'Track Shipment'. You can track a single parcel or up to 5 CN numbers separated by commas to view current status, origin and destination cities, and recorded checkpoint scans.",
   },
   {
     question: "What is a TCS CN number?",
     answer:
-      "A TCS CN number (Consignment Note number) is a unique tracking identifier assigned to every package, document, or freight shipment when it is registered with TCS Express. It links your physical shipment to the electronic manifest and is scanned at each transit facility, sorting hub, and delivery vehicle.",
+      "A TCS CN number (Consignment Number) is the unique tracking reference assigned to every parcel, document, or Cash on Delivery (COD) package when booked at a TCS Express Centre or picked up by a rider. Typically 10 to 13 numeric digits long (sometimes spanning 8 to 15 alphanumeric characters for corporate shipments), it links your package barcode to every hub and delivery scan.",
   },
   {
     question: "Where can I find my tracking number?",
     answer:
-      "Your tracking number is printed on the physical booking receipt or airway bill (AWB) issued by the TCS Express Centre counter representative. If your parcel was dispatched by an e-commerce store or corporate merchant, the CN number is typically sent via SMS or listed in your online order dispatch email.",
+      "You can find your TCS tracking number on the printed Air Waybill (AWB) booking receipt under 'Consignment Note No.' or below the barcode, in the automated SMS or WhatsApp alert sent to your phone, or inside the shipping details of your Daraz or e-commerce order once dispatched.",
   },
   {
     question: "How can I check TCS delivery status?",
     answer:
-      "You can check your delivery status directly through this tracking portal by submitting your CN number. The status panel clearly shows whether your shipment is Booked, Picked Up, In Transit, Arrived at Destination Hub, Out for Delivery, or Delivered.",
+      "Submit your CN number on tcstracking.org or the Track Shipment page to view the latest recorded courier status, including Shipment Booked, Shipment Picked Up, In Transit, Arrived at Destination Hub, Out for Delivery, or Delivered with Proof of Delivery (POD) details when returned by the courier gateway.",
   },
   {
     question: "What does In Transit mean?",
     answer:
-      "In Transit indicates that your shipment has left the origin pickup facility or regional sorting hub and is actively moving through the courier transport network—either via road linehaul transport, domestic air express freight, or multimodal cargo—en route to the destination city delivery center.",
+      "In Transit means your parcel has cleared the origin booking hub and is actively traveling between sorting facilities—such as between Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, or Peshawar—via road linehaul trucks or domestic air express cargo toward the destination city.",
   },
   {
     question: "What does Out for Delivery mean?",
     answer:
-      "Out for Delivery signifies that your package has arrived at the local courier delivery station in your area, has been assigned to a courier rider or delivery van driver, and is scheduled for physical delivery to your doorstep during normal operational delivery hours today.",
+      "Out for Delivery means your package has arrived at the local TCS delivery center serving your area and has been assigned to a courier rider for doorstep delivery today. If it is a Cash on Delivery (COD) parcel, keep the exact invoice amount ready.",
   },
   {
     question: "Why is my TCS tracking number not working?",
     answer:
-      "If your tracking number is not returning records, verify that you typed all digits correctly without spaces or accidental extra characters. If a parcel was booked very recently (within the last few hours), it might not appear online until the counter staff completes the initial manifest intake scan. If the issue persists for more than 12 hours, confirm the number with the sender or booking express center.",
+      "Common reasons include typing a store Order ID instead of the TCS CN number, leaving spaces/letters like 'CN' in the input, or checking too soon after drop-off. Newly booked parcels often take 2 to 6 hours to show their initial intake scan online. If no record appears after 12 to 24 hours, verify the digit-by-digit receipt with the sender.",
   },
   {
     question: "How long does TCS delivery take?",
     answer:
-      "Delivery transit time depends entirely on the specific service tier selected at booking and the distance between origin and destination cities. For domestic express within Pakistan, Overnight Express typically delivers within 1 to 2 business days between major cities, while Economy or Overland cargo services may take 3 to 5 business days. Remote or rural destinations require additional transit time.",
+      "Delivery duration depends on the service tier and route distance. Within Pakistan, TCS Overnight Express typically delivers in 1 to 2 working days between major cities, Same Day service delivers intra-city on the booking date, and Economy or Overland Cargo generally takes 3 to 5 working days. Remote towns, weekends, public holidays, and severe weather can add transit time.",
   },
   {
     question: "Can I track an international shipment?",
     answer:
-      "Yes, international shipments booked through TCS International Express can be tracked using their assigned international tracking reference or airway bill number. International consignments will display customs clearance milestones and international air freight movements.",
+      "Yes. International parcels sent via TCS International Express (such as shipments to the UAE, UK, USA, Saudi Arabia, or Canada) can be tracked using their assigned international consignment or air waybill number. International tracking timelines reflect export hub processing, customs brokerage clearance, and destination handover scans.",
   },
   {
     question: "What should I do if my parcel is delayed?",
     answer:
-      "If your parcel has exceeded the expected delivery window, first review the latest checkpoint remarks on this tracking portal to check if an address query, consignee contact attempt, or weather delay was logged. If no recent updates appear, contact the official TCS customer helpline or visit your nearest TCS Express Centre with your physical booking receipt to file an inquiry.",
+      "If a status has not updated for more than 48 working hours or shows a failed delivery attempt, first check the latest checkpoint remarks for address issues or branch hold notices. Then contact official TCS Customer Care on UAN 111-123-456 (+92 21 111-123-456 in Pakistan, +971 600 565651 in UAE) or email customercare@tcs.com.pk with your CN number.",
+  },
+  {
+    question: "Can I track a TCS parcel by mobile number without a CN number?",
+    answer:
+      "This independent tracking portal requires a CN number and does not query by personal phone numbers for privacy reasons. However, if you lost your receipt, you can check shipments linked to your booking phone number through the official TCS Express mobile app (via OTP verification) or by calling the official TCS helpline 111-123-456.",
+  },
+  {
+    question: "How do I track a Daraz or online store order shipped through TCS?",
+    answer:
+      "A Daraz Order ID and a TCS CN number are separate codes. Open your Daraz or store order details once the order status changes to 'Shipped' to copy the courier tracking number (or check your dispatch SMS), then enter that TCS CN number here to view hub-by-hub transit scans.",
+  },
+  {
+    question: "What does Closed on Arrival, Delivery Attempt Failed, or Returned to Shipper mean?",
+    answer:
+      "'Closed on Arrival' usually means the shipment reached the local branch after business hours or awaited dispatch and will move on the next working day. 'Delivery Attempt Failed' happens when the rider could not reach the consignee or premises were locked. 'Returned to Shipper (RTS)' means the parcel is heading back to the sender after repeated failed attempts or refusal.",
+  },
+  {
+    question: "What is the official TCS helpline and customer support contact?",
+    answer:
+      "tcstracking.org is an independent information portal and does not operate courier vans or branches. For physical parcel rerouting, COD complaints, or branch pickup, contact official TCS Pakistan Customer Care at UAN 111-123-456, email customercare@tcs.com.pk, or visit www.tcsexpress.com.",
   },
 ];
 
@@ -109,7 +129,7 @@ export default function FAQ({
             </h2>
             <div className="mx-auto mt-3.5 h-1 w-12 rounded-full bg-[#F21E26]" />
             <p className="mt-4 text-base text-slate-600">
-              Clear, reliable answers to the most common questions regarding TCS parcel tracking, CN numbers, and courier delivery procedures.
+              Clear answers to common questions on TCS parcel tracking, CN numbers, Daraz COD orders, delivery statuses, and official helpline support.
             </p>
           </div>
         )}

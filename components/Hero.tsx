@@ -11,24 +11,24 @@ import { TrackingResponse } from "@/lib/tracking/tracking-types";
 const HERO_SLIDES = [
   {
     image: "/images/red-delivery-van.jpg",
-    alt: "TCS courier delivery van parked outside a Pakistan logistics hub",
-    kicker: "SAFE & RELIABLE",
-    title: "TCS PARCEL TRACKING",
-    subtitle: "Independent portal to track TCS parcel and courier status across Pakistan.",
+    alt: "TCS courier delivery van operating parcel tracking routes across Pakistan",
+    kicker: "PAKISTAN & INTERNATIONAL",
+    title: "TCS TRACKING ONLINE",
+    subtitle: "Independent TCS courier tracking portal to check parcel status, COD orders, and CN updates across Pakistan.",
   },
   {
     image: "/images/courier-delivery.jpg",
-    alt: "Courier delivering a tracked parcel safely to customer at doorstep",
-    kicker: "FAST DELIVERY UPDATES",
-    title: "REAL-TIME CN LOOKUP",
-    subtitle: "Track single or up to 5 consignment numbers simultaneously in seconds.",
+    alt: "Courier rider delivering a tracked TCS parcel with proof of delivery at doorstep",
+    kicker: "INSTANT CN STATUS",
+    title: "TRACK TCS PARCEL BY CN",
+    subtitle: "Enter your 10 to 13-digit consignment number (or up to 5 CNs together) to view live shipment milestones.",
   },
   {
     image: "/images/parcel-sorting.jpg",
-    alt: "Sorted express parcels moving through courier hub conveyor",
-    kicker: "NATIONWIDE NETWORK",
-    title: "HUB TO DOORSTEP",
-    subtitle: "Instant checkpoint history, origin/destination cities, and delivery receipts.",
+    alt: "Express parcels moving through Karachi, Lahore, and Islamabad courier sorting hubs",
+    kicker: "HUB TO DOORSTEP",
+    title: "EXPRESS & COD UPDATES",
+    subtitle: "Check Overnight Express, Overland cargo, origin and destination cities, and proof of delivery scans.",
   },
 ];
 

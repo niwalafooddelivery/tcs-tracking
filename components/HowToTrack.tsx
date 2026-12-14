@@ -7,21 +7,21 @@ export default function HowToTrack() {
       step: "01",
       title: "Enter your TCS CN number",
       description:
-        "Locate the 8 to 15-digit Consignment Note (CN) number printed on your booking slip, shipping receipt, or e-commerce delivery SMS, and enter it into the search box.",
+        "Find the 10 to 13-digit Consignment Note (CN) number on your Air Waybill (AWB) receipt, booking SMS, or Daraz / e-commerce dispatch message. Enter the digits without spaces, hyphens, or the 'CN' prefix.",
       icon: Search,
     },
     {
       step: "02",
       title: "Click Track Shipment",
       description:
-        "Hit the 'Track Shipment' button or press Enter. Our server system securely validates your consignment number and queries the courier tracking provider.",
+        "Click the 'Track Shipment' button or press Enter. Our portal validates your consignment format and checks the live courier tracking gateway for recorded scans.",
       icon: MousePointerClick,
     },
     {
       step: "03",
-      title: "View available parcel tracking updates",
+      title: "View parcel status & history",
       description:
-        "Review your parcel's current shipment status, booking history, origin and destination hubs, and the chronological timeline of recorded courier scans.",
+        "See your current TCS delivery status, origin and destination cities (such as Karachi, Lahore, or Islamabad), transit hub timestamps, and final Proof of Delivery (POD) confirmation.",
       icon: CheckCircle,
     },
   ];
@@ -31,11 +31,11 @@ export default function HowToTrack() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl sm:text-4xl font-extrabold text-brand-navy tracking-tight">
-            How to Track Your TCS Parcel
+            How to Track Your TCS Parcel Online
           </h2>
           <div className="mx-auto mt-3.5 h-1 w-12 rounded-full bg-[#F21E26]" />
           <p className="mt-4 text-base text-slate-600">
-            Follow these three straightforward steps for TCS CN tracking in Pakistan and monitor your documents or courier packages online.
+            Follow these three simple steps for TCS courier tracking in Pakistan and check Overnight Express, Cash on Delivery (COD), or international parcel updates.
           </p>
         </div>
 

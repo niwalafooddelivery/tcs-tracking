@@ -58,17 +58,17 @@ export default function CustomerSupport() {
           {/* Right Support Copy */}
           <div className="lg:col-span-6 flex flex-col items-start text-left">
             <h2 className="text-3xl font-bold text-[#252525] tracking-tight">
-              Customer Support
+              Courier Support &amp; Helpline Directory
             </h2>
             <div className="mt-3 h-[3px] w-11 bg-[#E31E26]" />
             <p className="mt-5 text-[14.5px] leading-relaxed text-[#555555] max-w-md">
-              With the goal of making parcel tracking clearer and more helpful every day, our support resources assist you in verifying CN numbers, understanding transit scan updates, and connecting with the proper delivery support channels for your shipment queries.
+              Need help verifying a 10 to 13-digit CN number, decoding a &quot;Closed on Arrival&quot; or &quot;In Transit&quot; hub scan, or checking a delayed Cash on Delivery (COD) or Daraz parcel? Browse our tracking guide or find official TCS Express helpline contacts (Pakistan UAN 111-123-456) in our support directory.
             </p>
             <Link
               href="/contact"
               className="mt-6 inline-flex items-center justify-center px-12 py-2.5 rounded-[3px] bg-[#D81921] hover:bg-[#B8141B] text-white text-xs sm:text-sm font-medium shadow-xs transition-colors"
             >
-              Contact Us
+              Support &amp; Helpline
             </Link>
           </div>
         </div>
